@@ -26,7 +26,7 @@ test('TC-01. Вход в магазин и выход из аккаунта', as
 
   // Проверка ФИО и группы
   await expect(page.getByText(fullName, { exact: true })).toBeVisible();
-  await expect(page.getByText('НЕВЕРНАЯ_ГРУППА', { exact: true })).toBeVisible();
+  await expect(page.getByText(group, { exact: true })).toBeVisible();
 
   // Выход из аккаунта
   await page.getByText('Выйти', { exact: true }).click();
